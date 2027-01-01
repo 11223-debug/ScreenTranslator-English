@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Translator</string>
+    <string name="nav_dashboard">Screen</string>
+    <string name="nav_style">Style</string>
+    <string name="nav_sandbox">Photo &amp; Test</string>
+    <string name="nav_history">History</string>
+    <string name="hero_title">Screen Translator</string>
+    <string name="hero_subtitle">OCR recognition and live translation over any apps, documents and browsers</string>
+    <string name="btn_start_service">Start screen translation</string>
+    <string name="btn_stop_service">Stop translator</string>
+    <string name="status_service_active">Floating translator is active</string>
+    <string name="status_service_idle">Service stopped — ready to start</string>
+    <string name="diag_section_title">System and permission diagnostics (Android 14 / One UI)</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_ok">Allowed — floating button and overlays are ready</string>
+    <string name="perm_overlay_missing">Permission required to display translations over the screen</string>
+    <string name="perm_notif_title">Background service notification</string>
+    <string name="perm_notif_ok">Active — helps prevent the system from closing the service</string>
+    <string name="perm_notif_missing">Recommended for stable operation</string>
+    <string name="perm_capture_title">Screen capture token (MediaProjection)</string>
+    <string name="perm_capture_desc">Requested by the system each time the service starts (on Android 14+, choose “Entire screen”)</string>
+    <string name="lang_source_label">Source language</string>
+    <string name="lang_target_label">Target language</string>
+    <string name="swap_languages_desc">Swap languages</string>
+    <string name="mode_auto_title">Auto-translate when scrolling stops</string>
+    <string name="mode_auto_desc">Overlays are hidden while scrolling and refreshed when scrolling stops</string>
+    <string name="mode_tap_title">Translate when the bubble is tapped</string>
+    <string name="mode_tap_desc">Translates the screen once each time the floating button is tapped</string>
+    <string name="style_section_title">Translation overlay appearance</string>
+    <string name="style_preview_label">Screen overlay preview</string>
+    <string name="style_opacity_label">Background opacity</string>
+    <string name="style_font_scale_label">Translation font scale</string>
+    <string name="style_corner_radius_label">Overlay corner radius</string>
+    <string name="style_scan_interval_label">Auto-scan interval</string>
+    <string name="sandbox_title">OCR and image translation test</string>
+    <string name="sandbox_subtitle">Test the translator with built-in examples or load a screenshot from your gallery</string>
+    <string name="sandbox_pick_image">Choose screenshot from gallery</string>
+    <string name="sandbox_translate_now">Recognize and translate screen</string>
+    <string name="history_title">Translated phrase history</string>
+    <string name="history_empty_title">History is empty</string>
+    <string name="history_empty_subtitle">Start the screen translator or translate the demo screen in the Photo &amp; Test tab</string>
+    <string name="history_clear_all">Clear history</string>
+    <string name="history_search_hint">Search original or translation…</string>
+</resources>
